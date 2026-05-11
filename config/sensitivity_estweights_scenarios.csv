@@ -1,0 +1,3 @@
+scenario_id,scenario_label,N,x_prob_target,eta1_z_to_x,beta,event_scale,event_shape,alpha1_z_to_sampling,cases_n,controls_target,casebase_ratio,covariate_seed,replicate_seed_base
+estweights_binary_n10000,binary_estimated_inclusion_probability_sensitivity,10000,0.3,0.8,1.5,1e-6,5.01,0.75,200,200,200,47001,67000
+estweights_binary_n50000,binary_estimated_inclusion_probability_sensitivity,50000,0.3,0.8,1.5,1e-6,4.2,0.75,200,200,200,48001,68000

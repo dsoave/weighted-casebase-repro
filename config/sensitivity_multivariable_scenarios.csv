@@ -1,0 +1,3 @@
+scenario_id,scenario_label,N,x1_prob,x2_shift,x2_sd,beta_x1,beta_x2,event_scale,event_shape,cases_n,controls_n,casebase_ratio,covariate_seed,replicate_seed_base
+multivar_bincont_n10000,multivariable_binary_plus_continuous_sensitivity,10000,0.3,0.3,1,0.6931471805599453,0.4054651081081644,1e-6,5.01,200,200,200,41001,51000
+multivar_bincont_n50000,multivariable_binary_plus_continuous_sensitivity,50000,0.3,0.3,1,0.6931471805599453,0.4054651081081644,1e-6,4.2,200,200,200,42001,52000

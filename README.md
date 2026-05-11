@@ -1,6 +1,6 @@
 # Weighted Casebase Reproducibility Repository
 
-This repository contains the code needed to reproduce the simulation studies for the weighted casebase paper. It is set up so that a new user can clone the repository, install the required R packages, run the driver scripts, and regenerate the simulation outputs from scratch. Generated results are not stored in the repository and are intentionally recreated locally when you run the scripts.
+This repository contains the code needed to reproduce the simulation studies for Kwan et al. A Weighted Casebase Framework for Outcome-Dependent Two-Phase Sampling Designs. It is set up so that a new user can clone the repository, install the required R packages, run the driver scripts, and regenerate the simulation outputs from scratch. Generated results are not stored in the repository and are intentionally recreated locally when you run the scripts.
 
 ## What is in this repository
 
@@ -16,11 +16,8 @@ This repository contains the code needed to reproduce the simulation studies for
 - No simulation results
 - No generated tables or figures
 - No cached `.rds` outputs
-- No manuscript build artifacts
-- No private application data
-- No application-analysis code
 
-This is intentional. The repository is designed so that outputs are created locally after you run the scripts.
+The repository is designed so that outputs are created locally after you run the scripts.
 
 ## Before you start
 
@@ -176,14 +173,10 @@ If you do not set these, the scripts use their built-in defaults.
 ## Important notes
 
 - Do not expect any results to appear in the repository before you run the scripts.
-- Do not be concerned that `results/` looks empty when you first clone the repository.
-- The repository does not include any application-data analysis.
 - The repository is designed to run from the repository root using project-relative paths.
 - A few legacy helper scripts are included for provenance, but scripts `06`, `07`, and `08` expect a separate manuscript source tree and are not part of the clean-clone workflow described here.
 
 ## Citation / contact
 
-Please update this section before making the repository public.
-
-- Citation: add paper citation here
-- Contact: add maintainer email here
+- Citation: Kwan et al. A Weighted Casebase Framework for Outcome-Dependent Two-Phase Sampling Designs
+- Contact: dsoave@wlu.ca
